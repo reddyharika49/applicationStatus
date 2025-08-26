@@ -1,0 +1,44 @@
+/* ProgressHeader.module.css */
+
+.progress_header {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: end;
+  margin-bottom: 8px;
+  gap: 6px;
+}
+
+.progress_label {
+  color: #666;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.progress_wrapper {
+  width: 100px;
+  margin-left: 8px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  height: 6px;
+  background-color: #e0e0e0;
+}
+
+.progress_bar {
+  height: 100%;
+  background-color: #1e1eff;
+  border-radius: 2px;
+}
+
+.progress_slash {
+  position: absolute;
+  top: 50%;
+  width: 2px;
+  height: 16px;
+  background: #fff;
+  transform: translate(-50%, -50%) rotate(45deg);
+  border-radius: 1px;
+  pointer-events: none;
+  z-index: 2;
+}

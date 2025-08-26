@@ -1,0 +1,78 @@
+.header{
+    width: 100%;
+    height: 56px;
+    position: fixed;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    z-index: 999;
+    top: 0;
+}
+.logo{
+    width: 20%;
+}
+.logo_img{
+    margin: 0px;
+    text-align: start;
+}
+.header_right{
+    width: 80%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.search{
+    width: 50%;
+}
+.tophead_searchflex {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 23px;
+    border: 1px solid #EBECEF;
+    background: #FFF;
+    padding: 10px 20px;
+    width: 400px;
+    vertical-align: middle;
+}
+.sc_topheader_input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000;
+   
+
+}
+.profile_info{
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: flex-end;
+}
+.profile{
+    display: flex;
+    flex-direction: row;
+     align-items: center;
+}
+.emp_details{
+    margin-right: 5px;
+}
+.emp_profile_figure{
+    margin: 0px;
+    margin-right: 15px;
+}
+.emp_name{
+    margin: 0px;
+    text-align: start;
+}
+.emp_role{
+    margin: 0px;
+}
+

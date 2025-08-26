@@ -1,0 +1,33 @@
+/* StatusHeader.module.css */
+
+.status_info_header {
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-end;
+  background: #FFFEEC;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 1.25rem 1rem;
+}
+
+.status_text_header {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.status_info_item .status_label {
+  text-align: end;
+  color: #4C4C4C;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.status_info_item .status_value {
+  color: #000;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}

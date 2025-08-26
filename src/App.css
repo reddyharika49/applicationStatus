@@ -1,38 +1,29 @@
-.App {
-  text-align: center;
+aside{
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  height: 100%;
+  width: 15vw;
+  overflow-y: auto;
+  background-color: #FFF;
+  border-right: 1px solid #E5E9EB;
+  padding: 18px 18px 16px 18px;
+  overflow-y: auto; 
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+aside::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+main{
+  /* max-width: 100%; */
+  padding: 10px 10px 0 10px;
+  background-color: #F6F8F9;
+  margin-top: 54px;
+  margin-left: 17vw;
 }

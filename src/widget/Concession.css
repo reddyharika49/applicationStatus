@@ -1,0 +1,130 @@
+.concessions-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 15px;
+}
+.applyCoupon_label {
+  display: flex;
+  align-items: center; /* vertically center text and line */
+  gap: 8px;           /* space between text and line */
+}
+
+.applyCoupon_label label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center; /* ensures text + line stay in a row */
+  gap: 8px;
+}
+
+.line {
+  flex: 1;               /* line will stretch */
+  height: 1px;
+  background: linear-gradient(to right, #bbb, transparent); /* gray line */
+}
+
+.coupon-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.coupon-section input{
+    border-radius: 51px !important;
+    padding: 10px !important;
+}
+.apply-btn {
+  background-color: #8a6df1 !important;
+  text-transform: none;
+  border-radius: 51px !important;
+/* background-color: rgba(52, 37, 255, 0.36); */
+
+/* Inputs */
+box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.07);
+}
+
+.concessions-fields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.concession-input {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ✅ Put Yes/No + Dropdown in one row */
+.yesno-dropdown-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.yesno-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.yesno-buttons {
+  display: flex;
+  gap: 15px;
+}
+.yesno-buttons button{
+    border-radius: 51px;
+}
+
+.dropdown-section {
+  flex: 1;
+  max-width: 300px;
+}
+
+.proceed-btn {
+  display: flex;
+  justify-content: center;
+ 
+}
+
+.next-btn{
+color: #F6F8F9;;
+  padding: 0.6rem 1.5rem;
+  border: none;
+font-size: 12px;
+font-style: normal;
+font-weight: 600;
+line-height: 24px; /* 200% */
+letter-spacing: -0.072px;
+display: inline-flex;
+padding: 8px 34px;
+align-items: center;
+gap: 4px;
+  transition: background-color 0.3s ease;
+  border-radius: 6px;
+background-color: #3425FF;
+}
+/* ✅ Grid with 2 equal columns */
+/* .yesno-dropdown-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+  gap: 10px;
+  align-items: center;
+} */
+
+.yesno-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.yesno-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.dropdown-section {
+  display: flex;
+  flex-direction: column;
+}

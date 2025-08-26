@@ -1,0 +1,39 @@
+.sidebar_tabs ul{
+    margin-top: 54px;
+}
+/* Sidebar container */
+
+/* Sidebar list */
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Sidebar items */
+.sidebar-item {
+  margin: 4px 0;
+}
+
+/* Sidebar links */
+.sidebar-link {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #0b0c0d;
+  font-size: 15px;
+  font-weight: 400;
+  border-left: 4px solid transparent;
+  transition: all 0.2s ease-in-out;
+  
+}
+
+
+/* Active link */
+.sidebar-link.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+  
+
+}

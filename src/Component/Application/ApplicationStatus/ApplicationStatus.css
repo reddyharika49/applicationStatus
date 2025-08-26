@@ -1,0 +1,17 @@
+.application-container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.application-tabs {
+  margin-bottom: 16px;
+}
+
+.application-content {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  min-height: 200px;
+}
